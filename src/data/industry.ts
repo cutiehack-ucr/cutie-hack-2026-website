@@ -324,4 +324,12 @@ export const industryPeople: IndustryPerson[] = [
     company: "Codeset",
     linkedin: "",
   },
+  {
+    position: "Mentors",
+    name: "Jaimin Patel",
+    title: "Principle Solutions Engineer",
+    company: "OneTrust",
+    linkedin: "https://www.linkedin.com/in/jaiminsuketupatel/",
+    image: "/industry/jaimin_patel.jpg",
+  }
 ];
